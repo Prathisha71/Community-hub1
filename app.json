@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "CommunityHub",
+    "slug": "CommunityHub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "primaryColor": "#007BFF",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8F9FA"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F8F9FA",
+        "foregroundImage": "./assets/icon.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "CommunityHub",
+      "shortName": "CommunityHub",
+      "description": "Smart Community Management Platform",
+      "themeColor": "#007BFF",
+      "backgroundColor": "#F8F9FA",
+      "display": "standalone",
+      "startUrl": "/",
+      "splash": {
+        "image": "./assets/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#F8F9FA"
+      }
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-asset"
+    ]
+  }
+}
